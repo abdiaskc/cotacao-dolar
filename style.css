@@ -1,0 +1,6 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { margin:0; min-height:100vh; display:grid; place-items:center; background:#0f172a; color:#e2e8f0; }
+.card { background:#1e293b; padding:32px; border-radius:16px; text-align:center; width:min(92vw,380px); }
+.valor { font-size:42px; font-weight:bold; color:#4ade80; margin:16px 0 4px; }
+.detalhes { color:#94a3b8; font-size:14px; }
+button { margin-top:16px; padding:10px 22px; border:0; border-radius:8px; background:#22c55e; color:#052e16; font-weight:bold; cursor:pointer; }
